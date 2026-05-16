@@ -1,0 +1,242 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #7c7c8f;
+  color: #9a4848;
+  line-height: 1.7;
+}
+
+header {
+  background-color: #f5f1f1;
+  color: #fff;
+  padding: 25px;
+  text-align: center;
+}
+
+.navbar {
+  background-color: #111;
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.navbar li {
+  margin: 0 15px;
+}
+
+.navbar a {
+  color: #ddd;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition:
+    color 0.3s,
+    border-bottom 0.3s;
+  padding-bottom: 5px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #4da3ff;
+  border-bottom: 2px solid #4da3ff;
+}
+
+section {
+  padding: 25px;
+  max-width: 900px;
+  margin: auto;
+  text-align: justify;
+}
+
+h2 {
+  color: #222;
+  border-left: 5px solid #444;
+  padding-left: 10px;
+  margin-top: 30px;
+}
+
+ul {
+  margin-left: 40px;
+}
+
+.image-container {
+  margin: 25px 0;
+}
+
+.image-container img {
+  display: block;
+  margin: 0 auto 10px;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 8px;
+}
+
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+strong {
+  color: #000;
+}
+
+em {
+  color: #555;
+}
+body {
+  font-family: "Times New Roman", Georgia, serif; /* font chữ báo chí */
+  font-size: 18px; /* chữ nội dung to hơn một chút */
+  line-height: 1.8; /* giãn dòng thoáng hơn */
+  color: #222; /* màu chữ đậm, dễ đọc */
+  margin: 0;
+  padding: 0;
+  background-color: #fdfdfd; /* nền sáng giống báo điện tử */
+}
+
+h1 {
+  font-size: 32px; /* tiêu đề chính rất nổi bật */
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 24px; /* tiêu đề mục nhỏ */
+  font-weight: bold;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  border-left: 5px solid #444;
+  padding-left: 10px;
+}
+
+p {
+  margin-bottom: 20px; /* mỗi đoạn cách nhau rõ ràng */
+}
+
+blockquote {
+  font-style: italic;
+  color: #555;
+  border-left: 4px solid #ccc;
+  padding-left: 15px;
+  margin: 20px 0;
+}
+/* Phông chữ và nội dung chính */
+body {
+  font-family:
+    "Merriweather", "Times New Roman", Georgia, serif; /* font báo chí hiện đại */
+  font-size: 18px; /* chữ nội dung vừa mắt */
+  line-height: 1.8; /* giãn dòng thoáng */
+  color: #1a1a1a; /* màu chữ đậm, dễ đọc */
+  background-color: #ffffff; /* nền trắng tinh khiết */
+  margin: 0;
+  padding: 0;
+}
+
+/* Tiêu đề chính */
+h1 {
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+/* Tiêu đề mục nhỏ */
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  border-left: 5px solid #444;
+  padding-left: 10px;
+  color: #222;
+}
+
+/* Đoạn văn */
+p {
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* Trích dẫn nhân vật */
+blockquote {
+  font-style: italic;
+  color: #555;
+  border-left: 4px solid #ccc;
+  padding-left: 15px;
+  margin: 20px 0;
+  font-size: 17px;
+}
+/* Áp dụng cho cả danh sách gạch đầu dòng và phần giải thích */
+.image-container ul,
+.image-container ul + ul {
+  font-size: 16px; /* chữ bằng nhau */
+  padding-left: 60px; /* thụt lề đều nhau */
+  margin: 0;
+  line-height: 1.8;
+  list-style-position: inside;
+}
+
+.image-container ul li {
+  margin-bottom: 6px; /* khoảng cách giữa các dòng */
+}
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+.social-icons {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+.social-icons img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+.footer-text {
+  color: #333;
+  font-size: 14px;
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 5px 10px;
+  border-radius: 8px;
+  display: inline-block;
+}
+.social-icons img {
+  width: 40px;
+  transition:
+    transform 0.3s,
+    filter 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
